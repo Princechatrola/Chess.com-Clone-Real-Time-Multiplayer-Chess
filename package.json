@@ -1,0 +1,19 @@
+{
+  "name": "chess_com_video_27",
+  "version": "1.0.0",
+  "description": "1. Initialization\r - Socket and chess objects are initialized.\r - Board element is selected from the DOM.\r - Initial values for draggedPiece, sourceSquare, and player Role are set to null.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
